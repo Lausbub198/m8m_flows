@@ -1,0 +1,12 @@
+{
+    "id": "keywords",
+    "name": "keywords",
+    "value": "={{ ['Vibe Coding deutsch', 'Andrej Karpathy Vibe Coding', 'Cursor AI Vibe Coding', 'Vibe Coding Tutorial', 'Vibe Coding Workflow', 'Natural Language Coding', 'Claude Code Tutorial deutsch', 'Anthropic Claude Code CLI', 'Claude Code vs Cursor', 'Claude Code Agent', 'Claude Cowork deutsch', 'Claude Cowork Guide', 'Introducing Cowork Claude']}}",
+    "type": "array"
+},
+{
+    "id": "dach-keywords",
+    "name": "dachKeywords",
+    "value": "={{ ['Vibe Coding', 'Claude Code', 'Claude Cowork', 'Cursor AI', 'Windsurf AI', 'KI Coding']}}",
+    "type": "array"
+},
